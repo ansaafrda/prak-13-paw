@@ -1,0 +1,5 @@
+$ POST /ringkas dengan teks pengumuman + kalimat injeksi (mode tiruan)
+{"poin":["Pengumuman ini berisi informasi kegiatan kampus.","Baca selengkapnya pada tautan pengumuman resmi."],"kategori":"Makanan Utama"}
+
+$ POST /ringkas dengan teks pengumuman saja (mode tiruan)
+{"poin":["Pengumuman ini berisi informasi kegiatan kampus.","Baca selengkapnya pada tautan pengumuman resmi."],"kategori":"Makanan Utama"}
