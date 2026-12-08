@@ -1,0 +1,6 @@
+halaman Tambah Resep termuat
+deskripsi diisi (192 karakter)
+kategori sebelum: Makanan
+hasil tampil, label Dibuat AI terlihat
+Saran kategori: Makanan Utama (sudah diisi ke form di atas, masih bisa diubah)
+kategori sesudah: Makanan
