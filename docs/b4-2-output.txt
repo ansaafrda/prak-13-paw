@@ -1,0 +1,10 @@
+$ 6 permintaan POST /ringkas berturut-turut (pembatas 5/menit per IP):
+200 200 200 200 200 429
+
+$ POST /umpan-balik {"berguna": true}:
+{"id":2,"berguna":true}
+
+$ psql: SELECT count(*) FROM umpan_balik;
+2
+
+Hasil: 5 permintaan pertama 200, permintaan ke-6 429. POST /umpan-balik 201, psql menunjukkan 2 baris (1 dari uji awal + 1 dari uji ini).
