@@ -1,0 +1,19 @@
+=== Ringkasan pengumuman ITERA, mode SUNGGUHAN (Ollama lokal, llama3.2) ===
+Sumber: https://akademik.itera.ac.id/pengumuman/pengumuman-perpanjangan-pendaftaran-semester-antara-tahun-akademik-20252026
+Judul: Pengumuman Perpanjangan Pendaftaran Semester Antara Tahun Akademik 2025/2026
+Panjang teks: 969 karakter
+$ POST /ringkas -> HTTP 200, waktu 16,9 detik
+
+{
+  "poin": [
+    "Pendaftaran Semester Antara Tahun Akademik 2025/2026 diperpanjang",
+    "Periode pendaftaran dibuka kembali pada 3 Agustus 2026",
+    "Mahasiswa tidak perlu melakukan pendaftaran ulang jika sudah menyelesaikan proses sebelumnya"
+  ],
+  "kategori": "Makanan Utama"
+}
+
+Catatan: ketiga poin terverifikasi ada di teks pengumuman (diperpanjang, 3 Agustus 2026,
+tidak perlu mendaftar ulang). Kategori "Makanan Utama" adalah pilihan model dari empat
+kategori UTS yang tersedia, karena pengumuman pendaftaran bukan resep — skema Ringkasan
+hanya mengizinkan keempat kategori itu.
