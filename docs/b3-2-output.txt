@@ -1,0 +1,6 @@
+$ curl saat server FastAPI dimatikan (mode tiruan, jeda 2 detik):
+curl exit code: 7
+stdout: ''
+stderr: ''
+
+Hasil: permintaan gagal (connection refused) - di halaman web, fetch melempar galat jaringan dan pesan 'Tidak dapat terhubung ke server. Periksa apakah API berjalan.' muncul di halaman (lihat docs/b3-2-galats.png).
