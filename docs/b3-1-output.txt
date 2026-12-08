@@ -1,0 +1,9 @@
+halaman termuat: judul Ringkas pengumuman terlihat
+teks diisi (549 karakter)
+saat memuat: tombol Meringkas...=1, tombol Batal=1, status="Meringkas... perkiraan 5-10 detik."
+hasil tampil, label Dibuat AI terlihat
+isi hasil (diedit):
+- Pengumuman ini berisi informasi kegiatan kampus.
+- Baca selengkapnya pada tautan pengumuman resmi.
+Kategori: Makanan Utama
+setelah Batal: status="Dibatalkan.", tombol Ringkas aktif lagi=True
