@@ -1,0 +1,13 @@
+$ curl -s -i -X POST http://127.0.0.1:8002/ringkas -H "Content-Type: application/json" -d "{\"teks\": \"Terlalu pendek\"}"
+HTTP/1.1 422 Unprocessable Entity
+date: Tue, 08 Dec 2026 20:14:03 GMT
+server: uvicorn
+content-length: 161
+content-type: application/json
+vary: Origin
+
+{"detail":[{"type":"string_too_short","loc":["body","teks"],"msg":"String should have at least 50 characters","input":"Terlalu pendek","ctx":{"min_length":50}}]}
+$ curl -s -X POST http://127.0.0.1:8002/ringkas -d "{\"teks\": \"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\"}" (49 karakter)
+{"detail":[{"type":"string_too_short","loc":["body","teks"],"msg":"String should have at least 50 characters","input":"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx","ctx":{"min_length":50}}]}
+$ teks 50 karakter:
+200
