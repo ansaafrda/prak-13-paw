@@ -120,13 +120,15 @@ async def tanya_llm(sistem: str, isi: str) -> Ringkasan:
         "temperature": 0.2,
     }
     try:
-        async with httpx.AsyncClient(timeout=120) as klien:
+        # trust_env=False: jangan pakai proxy dari environment VM, karena
+        # Ollama berjalan lokal di http://localhost:11434.
+        async with httpx.AsyncClient(timeout=120, trust_env=False) as klien:
             resp = await klien.post(url, json=payload, headers=headers)
             resp.raise_for_status()
             data = resp.json()
         isi_jawaban = data["choices"][0]["message"]["content"]
         return Ringkasan.model_validate_json(isi_jawaban)
-    except (httpx.HTTPError, KeyError, IndexError, ValidationError, ValueError) as e:
+    except (httpx.HTTPError, httpx.InvalidURL, KeyError, IndexError, ValidationError, ValueError) as e:
         raise HTTPException(status_code=502, detail=f"Gagal meminta ringkasan ke model: {e}")
 
 
